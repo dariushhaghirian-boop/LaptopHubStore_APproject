@@ -1,0 +1,149 @@
+Styleguide – LaptopHub
+
+Situering
+
+Naam van de webshop
+LaptopHub
+
+Omschrijving
+LaptopHub is een moderne webshop gespecialiseerd in krachtige en betrouwbare laptops voor werk, studie en entertainment. Of je nu een student bent die een lichte laptop nodig heeft voor dagelijks gebruik, een developer die krachtige prestaties vereist, of een gamer die maximale performance zoekt – bij LaptopHub vind je een toestel dat perfect bij je past.
+
+Wij selecteren enkel laptops die bekend staan om hun kwaliteit, snelheid en duurzaamheid. Dankzij duidelijke specificaties en eerlijke productinformatie helpen we je om snel de juiste keuze te maken. LaptopHub combineert technologie, prestaties en gebruiksgemak in één overzichtelijke webshop.
+
+Producten
+
+1. Ultrabook Air 14
+
+Omschrijving
+De Ultrabook Air 14 is ontworpen voor mensen die mobiliteit en prestaties willen combineren. Deze lichte en dunne laptop is ideaal voor studenten, professionals en iedereen die vaak onderweg werkt. Dankzij de snelle processor en energiezuinige hardware kun je probleemloos multitasken, documenten bewerken en online werken zonder vertraging.
+
+Specificaties
+- 14 inch Full HD display  
+- Intel Core i5 processor  
+- 16GB RAM  
+- 512GB SSD opslag  
+- Gewicht: 1.3 kg  
+- Batterijduur tot 12 uur  
+
+Bron afbeelding  
+https://unsplash.com/photos/macbook-on-table
+
+2. PowerPro Developer Laptop
+
+Omschrijving
+De PowerPro Developer Laptop is speciaal ontworpen voor developers en professionals die krachtige prestaties nodig hebben. Dankzij de snelle processor en ruime hoeveelheid RAM kun je probleemloos meerdere applicaties tegelijk draaien, code compileren en zware software gebruiken.
+
+Specificaties
+- 15.6 inch IPS display  
+- Intel Core i7 processor  
+- 32GB RAM  
+- 1TB SSD opslag  
+- Backlit keyboard  
+- Snelle USB-C en Thunderbolt poorten  
+
+Bron afbeelding  
+https://unsplash.com/photos/laptop-code-screen
+
+3. Titan Gaming Laptop
+
+Omschrijving
+De Titan Gaming Laptop biedt maximale prestaties voor gamers. Met een krachtige grafische kaart en een snelle processor kun je moderne games spelen op hoge instellingen. Het high-refresh display zorgt voor een vloeiende en responsieve game-ervaring.
+
+Specificaties
+- 17 inch 144Hz display  
+- AMD Ryzen 7 processor  
+- NVIDIA RTX grafische kaart  
+- 32GB RAM  
+- 1TB SSD opslag  
+- RGB toetsenbord  
+
+Bron afbeelding  
+https://unsplash.com/photos/gaming-laptop
+
+4. Business Elite Laptop
+
+Omschrijving
+De Business Elite Laptop is ontwikkeld voor professionals die betrouwbaarheid en veiligheid nodig hebben. Dankzij de robuuste bouwkwaliteit en lange batterijduur is deze laptop perfect voor kantoorwerk, zakelijke reizen en meetings.
+
+Specificaties
+- 14 inch anti-glare display  
+- Intel Core i7 processor  
+- 16GB RAM  
+- 512GB SSD opslag  
+- Fingerprint scanner  
+- Aluminium behuizing  
+
+Bron afbeelding  
+https://unsplash.com/photos/work-laptop
+
+5. Student Basic Laptop
+
+Omschrijving
+De Student Basic Laptop is een betaalbare en praktische laptop voor dagelijks gebruik. Ideaal voor studenten die een betrouwbaar toestel nodig hebben voor school, internet en multimedia.
+
+Specificaties
+- 15 inch display  
+- Intel Core i3 processor  
+- 8GB RAM  
+- 256GB SSD opslag  
+- Webcam voor online lessen  
+- Lichtgewicht ontwerp  
+
+Bron afbeelding  
+https://unsplash.com/photos/student-laptop
+
+6. Creator Studio Laptop
+
+Omschrijving
+De Creator Studio Laptop is perfect voor designers, videobewerkers en content creators. Dankzij het hoge resolutie scherm en de krachtige hardware kun je moeiteloos werken met zware grafische software.
+
+Specificaties
+- 16 inch 4K display  
+- Intel Core i9 processor  
+- 32GB RAM  
+- 1TB SSD opslag  
+- NVIDIA RTX GPU  
+- Kleuraccurate display  
+
+Bron afbeelding  
+https://unsplash.com/photos/creative-laptop
+
+Auteur
+
+Dariush Haghirian is een student webdevelopment met interesse in technologie, software en digitale innovatie. Tijdens zijn studies ontwikkelt hij projecten rond webontwikkeling en moderne technologie. Met LaptopHub combineert hij zijn interesse in hardware en webdesign door een overzichtelijke en gebruiksvriendelijke webshop te bouwen.
+
+
+Styleguide
+
+Theme
+Light theme
+
+
+Kleurpalet
+Background color
+- #0F172A
+- #1E293B
+- #334155
+
+Text color
+- #F8FAFC
+- #E2E8F0
+- #CBD5F5
+
+Primary color
+- #6366F1
+- #4F46E5
+- #818CF8
+
+Secondary color
+- #F59E0B
+- #D97706
+- #FBBF24
+
+Lettertypes
+
+Primary font
+Poppins
+
+Secondary font
+Roboto

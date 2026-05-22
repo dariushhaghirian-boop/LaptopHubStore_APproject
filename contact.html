@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - LaptopHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html"
+          ><img src="assets/logo.png" alt="LaptopHub Logo"
+        /></a>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search">
+        <input type="text" placeholder="Zoek laptop..." />
+        <button>Zoek</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h1>Neem contact op</h1>
+        <p>
+          Heb je vragen over een product of bestelling? Vul het formulier in en
+          we reageren zo snel mogelijk.
+        </p>
+      </section>
+
+      <div class="contact-grid">
+        <form id="contactForm">
+          <div id="FormUserNotify"></div>
+          <div class="form-group">
+            <label for="name">Naam</label>
+            <input type="text" id="name" name="name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mailadres</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactType">Aan wie wil je schrijven?</label>
+            <select id="contactType" name="contactType">
+              <option value="builder">Website builder</option>
+              <option value="manager">Webshop manager</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Bericht</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <button type="submit" class="button">Verstuur bericht</button>
+        </form>
+
+        <div class="map-placeholder">
+          <p>Hier komt de kaart</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>2026 LaptopHub</p>
+    </footer>
+    <script type="module" src="./js/contact.js"></script>
+  </body>
+</html>
