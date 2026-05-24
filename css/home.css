@@ -6,18 +6,21 @@
 }
 
 .best-products {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 
 .product-card {
   height: 250px;
-  background-size: cover;
+  background-size: contain;
   background-position: center;
+  background-repeat: no-repeat;
+  background-color: white;
   border-radius: 8px;
   display: flex;
   align-items: flex-end;
+  overflow: hidden;
 }
 
 .card-content {
@@ -25,6 +28,11 @@
   width: 100%;
   padding: 15px;
   border-radius: 0 0 8px 8px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .author {
@@ -42,9 +50,11 @@
 .author img {
   width: 100px;
   height: 100px;
+  min-width: 100px;
   object-fit: cover;
   border-radius: 50%;
   margin-top: -60px;
+  flex-shrink: 0;
 }
 
 @media (min-width: 1024px) {
@@ -60,13 +70,29 @@
 
   .best-products {
     grid-column: span 2;
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-areas:
+      "big big"
+      "small1 small2";
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 350px 250px;
     gap: 20px;
   }
 
   .best-products .product-card {
-    width: 33.33%;
+    height: 100%;
+  }
+
+  .best-products .product-card:nth-child(1) {
+    grid-area: big;
+  }
+
+  .best-products .product-card:nth-child(2) {
+    grid-area: small1;
+  }
+
+  .best-products .product-card:nth-child(3) {
+    grid-area: small2;
   }
 
   .author {

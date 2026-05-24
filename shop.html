@@ -10,21 +10,21 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/shop.css" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/shop.css" />
   </head>
   <body>
     <header>
       <div class="logo">
-        <a href="index.html"
-          ><img src="assets/logo.png" alt="LaptopHub Logo"
+        <a href="./index.html"
+          ><img src="./assets/logo.png" alt="LaptopHub Logo"
         /></a>
       </div>
       <nav>
-        <a href="index.html">Home</a>
-        <a href="shop.html">Shop</a>
-        <a href="contact.html">Contact</a>
+        <a href="./index.html">Home</a>
+        <a href="./shop.html" class="active">Shop</a>
+        <a href="./contact.html">Contact</a>
       </nav>
       <div class="search">
         <input type="text" placeholder="Zoek laptop..." />
@@ -36,116 +36,34 @@
       <aside>
         <h3>Shopping Cart</h3>
         <p id="empty-cart-msg">Winkelwagen is leeg</p>
-        <div id="cart-items"></div>
+        <table id="cart-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Prijs</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cart-items"></tbody>
+        </table>
+        <p id="cart-total"></p>
+
+        <h3>Wishlist</h3>
+        <p id="empty-wish-msg">Wishlist is leeg</p>
+        <table id="wish-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Prijs</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="wish-items"></tbody>
+        </table>
       </aside>
 
-      <section class="products">
+      <section class="products" id="product-list">
         <h2>Onze laptops</h2>
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop1.jpg" alt="Acer Nitro" />
-            <button class="cart-btn" data-name="Acer Nitro" data-price="890">
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>Acer Nitro</h3>
-          <p>Krachtige gaming laptop</p>
-          <p class="price">890 EUR.</p>
-          <a href="product-acer.html" class="button">Bekijk product</a>
-        </article>
-
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop2.jpg" alt="Apple Macbook" />
-            <button class="cart-btn" data-name="Apple Macbook" data-price="999">
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>Apple Macbook</h3>
-          <p>Ideaal voor design en development</p>
-          <p class="price">999 EUR.</p>
-          <a href="product-Apple.html" class="button">Bekijk product</a>
-        </article>
-
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop3.jpg" alt="Asus Zenbook" />
-            <button class="cart-btn" data-name="Asus Zenbook" data-price="1400">
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>Asus Zenbook</h3>
-          <p>Licht en snel voor dagelijks gebruik</p>
-          <p class="price">1400 EUR.</p>
-          <a href="product-asus.html" class="button">Bekijk product</a>
-        </article>
-
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop4.jpg" alt="HP Pavilion" />
-            <button class="cart-btn" data-name="HP Pavilion" data-price="800">
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>HP Pavilion</h3>
-          <p>Betrouwbare laptop voor werk</p>
-          <p class="price">800 EUR.</p>
-          <a href="product-hp.html" class="button">Bekijk product</a>
-        </article>
-
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop5.jpg" alt="Lenovo Thinkpad" />
-            <button
-              class="cart-btn"
-              data-name="Lenovo Thinkpad"
-              data-price="790"
-            >
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>Lenovo Thinkpad</h3>
-          <p>Professionele business laptop</p>
-          <p class="price">790 EUR.</p>
-          <a href="product-lenovo.html" class="button">Bekijk product</a>
-        </article>
-
-        <article class="product">
-          <div class="image-wrapper">
-            <img src="assets/images/laptop6.jpg" alt="MSI Gaming" />
-            <button class="cart-btn" data-name="MSI Gaming" data-price="1650">
-              <img
-                src="assets/cart.png"
-                alt="cart"
-                style="width: 18px; height: 18px"
-              />
-            </button>
-          </div>
-          <h3>MSI Gaming</h3>
-          <p>High performance gaming laptop</p>
-          <p class="price">1650 EUR.</p>
-          <a href="product-MSI.html" class="button">Bekijk product</a>
-        </article>
       </section>
     </main>
 

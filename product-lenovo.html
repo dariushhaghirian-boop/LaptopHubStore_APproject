@@ -3,28 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lenovo - LaptopHub</title>
+    <title>LaptopHub - Lenovo Thinkpad</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/product.css" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/product.css" />
   </head>
   <body>
     <header>
       <div class="logo">
-        <a href="index.html"
-          ><img src="assets/logo.png" alt="LaptopHub Logo"
+        <a href="./index.html"
+          ><img src="./assets/logo.png" alt="LaptopHub Logo"
         /></a>
       </div>
       <nav>
-        <a href="index.html">Home</a>
-        <a href="shop.html">Shop</a>
-        <a href="contact.html">Contact</a>
+        <a href="./index.html">Home</a>
+        <a href="./shop.html" class="active">Shop</a>
+        <a href="./contact.html">Contact</a>
       </nav>
       <div class="search">
         <input type="text" placeholder="Zoek laptop..." />
@@ -33,8 +33,9 @@
     </header>
 
     <main>
+      <a href="./shop.html" class="back-btn">← Terug naar shop</a>
       <figure>
-        <img src="assets/images/laptop5.jpg" alt="Lenovo Laptop" />
+        <img src="./assets/images/laptop5.jpg" alt="Lenovo Laptop" />
         <figcaption>Bron: Bol.com</figcaption>
       </figure>
 
@@ -58,12 +59,15 @@
           <li>Tot 7 uur batterijduur</li>
         </ul>
         <br />
-        <button class="button">Toevoegen aan wishlist</button>
+        <button class="wish-btn button" data-name="Lenovo Thinkpad" data-price="790">
+          Toevoegen aan wishlist <span class="heart">♡</span>
+        </button>
       </div>
     </main>
 
     <footer>
       <p>© 2026 LaptopHub</p>
     </footer>
+    <script type="module" src="./js/product.js"></script>
   </body>
 </html>

@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(cat \"/mnt/c/Users/User/Desktop/web/project/contact.html\" 2>/dev/null || cat \"c:/Users/User/Desktop/web/project/contact.html\")",
-      "Read(//mnt/c/Users/User/Desktop/web/project/**)"
-    ]
-  }
-}

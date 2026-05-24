@@ -1,149 +1,321 @@
-Styleguide – LaptopHub
+LaptopHub - Webshop voor laptops
 
-Situering
+================================================
+SITUERING
+================================================
 
 Naam van de webshop
 LaptopHub
 
-Omschrijving
-LaptopHub is een moderne webshop gespecialiseerd in krachtige en betrouwbare laptops voor werk, studie en entertainment. Of je nu een student bent die een lichte laptop nodig heeft voor dagelijks gebruik, een developer die krachtige prestaties vereist, of een gamer die maximale performance zoekt – bij LaptopHub vind je een toestel dat perfect bij je past.
-
-Wij selecteren enkel laptops die bekend staan om hun kwaliteit, snelheid en duurzaamheid. Dankzij duidelijke specificaties en eerlijke productinformatie helpen we je om snel de juiste keuze te maken. LaptopHub combineert technologie, prestaties en gebruiksgemak in één overzichtelijke webshop.
-
-Producten
-
-1. Ultrabook Air 14
-
-Omschrijving
-De Ultrabook Air 14 is ontworpen voor mensen die mobiliteit en prestaties willen combineren. Deze lichte en dunne laptop is ideaal voor studenten, professionals en iedereen die vaak onderweg werkt. Dankzij de snelle processor en energiezuinige hardware kun je probleemloos multitasken, documenten bewerken en online werken zonder vertraging.
-
-Specificaties
-- 14 inch Full HD display  
-- Intel Core i5 processor  
-- 16GB RAM  
-- 512GB SSD opslag  
-- Gewicht: 1.3 kg  
-- Batterijduur tot 12 uur  
-
-Bron afbeelding  
-https://unsplash.com/photos/macbook-on-table
-
-2. PowerPro Developer Laptop
-
-Omschrijving
-De PowerPro Developer Laptop is speciaal ontworpen voor developers en professionals die krachtige prestaties nodig hebben. Dankzij de snelle processor en ruime hoeveelheid RAM kun je probleemloos meerdere applicaties tegelijk draaien, code compileren en zware software gebruiken.
-
-Specificaties
-- 15.6 inch IPS display  
-- Intel Core i7 processor  
-- 32GB RAM  
-- 1TB SSD opslag  
-- Backlit keyboard  
-- Snelle USB-C en Thunderbolt poorten  
-
-Bron afbeelding  
-https://unsplash.com/photos/laptop-code-screen
-
-3. Titan Gaming Laptop
-
-Omschrijving
-De Titan Gaming Laptop biedt maximale prestaties voor gamers. Met een krachtige grafische kaart en een snelle processor kun je moderne games spelen op hoge instellingen. Het high-refresh display zorgt voor een vloeiende en responsieve game-ervaring.
-
-Specificaties
-- 17 inch 144Hz display  
-- AMD Ryzen 7 processor  
-- NVIDIA RTX grafische kaart  
-- 32GB RAM  
-- 1TB SSD opslag  
-- RGB toetsenbord  
-
-Bron afbeelding  
-https://unsplash.com/photos/gaming-laptop
-
-4. Business Elite Laptop
-
-Omschrijving
-De Business Elite Laptop is ontwikkeld voor professionals die betrouwbaarheid en veiligheid nodig hebben. Dankzij de robuuste bouwkwaliteit en lange batterijduur is deze laptop perfect voor kantoorwerk, zakelijke reizen en meetings.
-
-Specificaties
-- 14 inch anti-glare display  
-- Intel Core i7 processor  
-- 16GB RAM  
-- 512GB SSD opslag  
-- Fingerprint scanner  
-- Aluminium behuizing  
-
-Bron afbeelding  
-https://unsplash.com/photos/work-laptop
-
-5. Student Basic Laptop
-
-Omschrijving
-De Student Basic Laptop is een betaalbare en praktische laptop voor dagelijks gebruik. Ideaal voor studenten die een betrouwbaar toestel nodig hebben voor school, internet en multimedia.
-
-Specificaties
-- 15 inch display  
-- Intel Core i3 processor  
-- 8GB RAM  
-- 256GB SSD opslag  
-- Webcam voor online lessen  
-- Lichtgewicht ontwerp  
-
-Bron afbeelding  
-https://unsplash.com/photos/student-laptop
-
-6. Creator Studio Laptop
-
-Omschrijving
-De Creator Studio Laptop is perfect voor designers, videobewerkers en content creators. Dankzij het hoge resolutie scherm en de krachtige hardware kun je moeiteloos werken met zware grafische software.
-
-Specificaties
-- 16 inch 4K display  
-- Intel Core i9 processor  
-- 32GB RAM  
-- 1TB SSD opslag  
-- NVIDIA RTX GPU  
-- Kleuraccurate display  
-
-Bron afbeelding  
-https://unsplash.com/photos/creative-laptop
-
 Auteur
+Dariush Haghirian
+Student aan AP Hogeschool, opleiding toegepaste informatica.
 
-Dariush Haghirian is een student webdevelopment met interesse in technologie, software en digitale innovatie. Tijdens zijn studies ontwikkelt hij projecten rond webontwikkeling en moderne technologie. Met LaptopHub combineert hij zijn interesse in hardware en webdesign door een overzichtelijke en gebruiksvriendelijke webshop te bouwen.
+Omschrijving
+LaptopHub is een moderne webshop voor krachtige laptops voor werk, studie en
+gaming. Vind eenvoudig de perfecte laptop voor jouw behoeften.
+
+Doel van het project
+Dit is een semesterproject voor het vak Webtechnologie. Het doel is om kennis
+van HTML, CSS en JavaScript toe te passen in een echte webshop met responsive
+design, dynamische content, een werkende winkelwagen, wishlist en een
+contactformulier met validatie.
 
 
-Styleguide
+================================================
+PAGINAS
+================================================
+
+1. index.html         - Home (intro, author kaart, best products)
+2. shop.html          - Shop (alle laptops, winkelwagen, wishlist)
+3. contact.html       - Contact (formulier + Leaflet kaart)
+4. styleguide.html    - Styleguide (kleuren, fonts, knoppen)
+5. product-acer.html  - Acer Nitro detailpagina
+6. product-Apple.html - Apple Macbook detailpagina
+7. product-asus.html  - Asus Zenbook detailpagina
+8. product-hp.html    - HP Pavilion detailpagina
+9. product-lenovo.html- Lenovo Thinkpad detailpagina
+10. product-MSI.html  - MSI Gaming detailpagina
+
+
+================================================
+PRODUCTEN
+================================================
+
+1. Acer Nitro
+Prijs: 890 EUR
+Omschrijving
+Aangedreven door een AMD Ryzen AI 7 350 processor en NVIDIA GeForce RTX 4050
+laptop-GPU, is de Acer Nitro V 16 AI ontworpen voor intensief gamen. Dankzij
+het AI-gedreven aanpassingsvermogen wordt er ongekende kracht en precisie
+geleverd voor een soepele, razendsnelle game-ervaring.
+Specificaties
+- 16 Inch display
+- AMD Ryzen 7 processor
+- 16GB RAM
+- 512GB SSD opslag
+- Tot 10 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+2. Apple Macbook
+Prijs: 999 EUR
+Omschrijving
+De Apple MacBook is een krachtige en elegante laptop die perfect is voor
+developers, designers en content creators. Dankzij de hoge prestaties en het
+heldere display kun je efficient werken en creatieve projecten uitvoeren.
+Specificaties
+- 14 inch Retina display
+- Apple M-series processor
+- 16GB RAM
+- 512GB SSD opslag
+- Tot 18 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+3. Asus Zenbook
+Prijs: 1400 EUR
+Omschrijving
+Deze ASUS Zenbook A14 UX3407QA-QD237W is een compacte laptop met een
+superlicht ontwerp van minder dan 1 kg. Hij heeft een OLED scherm met
+uitstekende beeldkwaliteit dankzij het diepe zwartniveau, hoge
+contrastverhouding en brede kijkhoeken.
+Specificaties
+- 14 Inch display
+- Qualcomm Snapdragon X processor
+- 16GB RAM
+- 512GB SSD opslag
+- Tot 9 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+4. HP Pavilion
+Prijs: 800 EUR
+Omschrijving
+Deze HP Pavilion 16-af0042nb wordt geadviseerd voor studies die meer kracht
+eisen van de laptop. De laptop is in staat meerdere zware studie gerelateerde
+taken uit te voeren. Deze laptop is razendsnel dankzij de snelle processor en
+SSD. Door de gezichtsherkenning kan je gemakkelijk en veilig inloggen. Dankzij
+het verlichte toetsenbord is werken in donkere ruimtes geen enkel probleem.
+Specificaties
+- 16 Inch display
+- Intel Core Ultra 5 processor
+- 16GB RAM
+- 512GB SSD opslag
+- Tot 6 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+5. Lenovo ThinkPad E16
+Prijs: 790 EUR
+Omschrijving
+De 16 inch Lenovo ThinkPad E16 Gen 3-laptop is ontworpen voor dynamische
+professionals. Dankzij de AMD Ryzen 200-serie levert het uitstekende
+multitasking-prestaties, terwijl AI-gestuurde optimalisatie de productiviteit
+verhoogt. Het compacte ontwerp biedt een krachtige grafische kaart, waardoor
+het perfect is voor de meest efficiente taken onderweg.
+Specificaties
+- 16 Inch display
+- AMD Ryzen 7 processor
+- 32GB RAM
+- 1024GB SSD opslag
+- Tot 7 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+6. MSI Thin 15
+Prijs: 1650 EUR
+Omschrijving
+Deze MSI Thin 15 B13UC-2849BE is ideaal voor de gamer die af en toe een game
+wilt spelen en gamen niet als een main hobby ziet. Performance hoeft niet op
+de meest hoge instellingen, echter moet een spelletje wel speelbaar zijn
+wanneer nodig. Dankzij het IPS scherm heb je een brede kijkhoek en een
+realistische kleurweergave. Deze laptop is razendsnel dankzij de snelle
+processor en SSD.
+Specificaties
+- 15.6 Inch display
+- Intel Core i5 13420H processor
+- 16GB RAM
+- 512GB SSD opslag
+- Tot 5 uur batterijduur
+Bron afbeelding: Bol.com
+
+
+================================================
+AUTEUR
+================================================
+
+Dariush Haghirian is student aan AP Hogeschool, opleiding toegepaste
+informatica. Hij is gepassioneerd door laptops en hardware en wil graag meer
+leren over webtechnologie. LaptopHub is zijn semesterproject waar hij zijn
+kennis van HTML, CSS en JavaScript in toepast.
+
+
+================================================
+STYLEGUIDE
+================================================
 
 Theme
-Light theme
-
+Dark theme
 
 Kleurpalet
-Background color
-- #0F172A
-- #1E293B
-- #334155
 
-Text color
-- #F8FAFC
-- #E2E8F0
-- #CBD5F5
+Background colors
+- #0F172A   (body achtergrond)
+- #1E293B   (kaarten, aside, form)
+- #334155   (lijnen, borders)
 
-Primary color
-- #6366F1
-- #4F46E5
-- #818CF8
+Text colors
+- #F8FAFC   (hoofdtekst)
+- #94A3B8   (figcaption)
 
-Secondary color
-- #F59E0B
-- #D97706
-- #FBBF24
+Accent color
+- #F59E0B   (knoppen, active nav, hartje active)
+- #D97706   (wish-btn active op productpagina)
+
+Form feedback colors
+- yellow         (error bericht)
+- greenyellow    (success bericht)
+- red            (foute input border)
+
 
 Lettertypes
 
-Primary font
-Poppins
+Primary font (headings)
+Poppins - weight 400, 600, 700
 
-Secondary font
-Roboto
+Secondary font (body tekst)
+Roboto - weight 400, 500
+
+
+Spacing
+- Padding op kaarten: 20px - 30px
+- Gap tussen elementen: 15px - 30px
+- Border-radius: 4px (knoppen), 6px (afbeeldingen), 8px (kaarten)
+- Body max-width: 1440px
+
+
+Knoppen
+- .cta / .button  - oranje achtergrond (#F59E0B), zwarte tekst, font-weight 600
+- .back-btn       - donkergrijze achtergrond (#1E293B), witte tekst
+- .cart-btn       - oranje vierkante knop met cart emoji
+- .wish-btn       - donkergrijze knop met hartje (♡ / ♥)
+- .remove-btn     - X knop, alleen zichtbaar op hover
+
+
+================================================
+RESPONSIVE DESIGN
+================================================
+
+Mobile-first benadering:
+- Basis stijlen zijn voor mobiele schermen
+- Breakpoint: @media (min-width: 1024px) voor desktop layout
+
+Layout per pagina (desktop):
+- index.html  : Grid 1fr 1fr voor intro + author kaart, best-products span 2
+                kolommen met grid-template-areas (1 grote + 2 kleine kaarten)
+- shop.html   : Flex row, products links (3 per rij), aside rechts (250px)
+- contact.html: Grid 1fr 1fr (form links, kaart rechts)
+- product-*   : Grid 1fr 1fr (afbeelding links, info rechts)
+
+
+================================================
+TECHNIEKEN GEBRUIKT
+================================================
+
+HTML
+- Semantische tags: header, nav, main, aside, section, article, footer, figure
+- Geen onclick attributen
+- data-* attributen voor JS communicatie (data-id, data-name, data-price)
+
+CSS
+- Flexbox layouts
+- CSS Grid (incl. grid-template-areas op homepagina)
+- Mobile-first media queries
+- CSS reset library (the-new-css-reset)
+- Google Fonts (Poppins + Roboto)
+
+JavaScript
+- ES6 modules (import / export default)
+- DOM manipulation via document.createElement
+- Event listeners (addEventListener)
+- localStorage met JSON.stringify / JSON.parse voor cart en wishlist
+- Dynamic content: producten uit JS array gerenderd op shop.html
+
+Externe bibliotheken
+- Leaflet.js (CDN) voor de kaart op contact.html
+
+
+================================================
+FUNCTIONALITEITEN
+================================================
+
+1. Navigatie
+   - Active state in nav (huidige pagina oranje onderstreept)
+   - Logo linkt naar home
+   - Styleguide link in footer
+
+2. Shop pagina
+   - Producten dynamisch gegenereerd uit products.js
+   - Cart knop voegt product toe (met qty bij duplicaten)
+   - Wishlist knop (hartje) toggle add / remove
+   - Cart en wishlist persistent via localStorage
+   - X knop verschijnt op hover om items te verwijderen
+   - Totaalprijs van de cart wordt getoond
+
+3. Product detailpagina
+   - Terug naar shop knop
+   - Wishlist knop met state (♡ / ♥) gesynchroniseerd met localStorage
+
+4. Contact pagina
+   - JS form validatie (geen HTML5 required)
+   - Naam, email (@ check), bericht velden
+   - Rode border bij fout, gele/groene melding
+   - Leaflet kaart met 2 markers (Antwerpen + Brussel)
+   - Custom logo icon voor markers
+
+5. Styleguide pagina
+   - Overzicht van alle gebruikte kleuren, fonts, knoppen en spacing
+
+
+================================================
+BESTANDSSTRUCTUUR
+================================================
+
+project/
+├── index.html
+├── shop.html
+├── contact.html
+├── styleguide.html
+├── product-acer.html
+├── product-Apple.html
+├── product-asus.html
+├── product-hp.html
+├── product-lenovo.html
+├── product-MSI.html
+├── info.txt
+├── css/
+│   ├── reset.css
+│   ├── general.css
+│   ├── home.css
+│   ├── shop.css
+│   ├── contact.css
+│   ├── product.css
+│   └── styleguide.css
+├── js/
+│   ├── products.js   (data array, 6 laptops)
+│   ├── shop.js       (rendering, cart, wishlist op shop pagina)
+│   ├── product.js    (wishlist knop op detailpagina)
+│   ├── contact.js    (form validatie)
+│   └── map.js        (Leaflet kaart)
+└── assets/
+    ├── logo.png
+    ├── author.jpg
+    ├── cart.png
+    └── images/
+        ├── laptop1.jpg
+        ├── laptop2.jpg
+        ├── laptop3.jpg
+        ├── laptop4.jpg
+        ├── laptop5.jpg
+        └── laptop6.jpg

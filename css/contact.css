@@ -17,6 +17,7 @@ form {
   display: flex;
   flex-direction: column;
   gap: 15px;
+  order: 2;
 }
 
 .form-group {
@@ -40,14 +41,15 @@ textarea {
   min-height: 100px;
 }
 
-.map-placeholder {
-  background: #1e293b;
+#map {
+  height: 400px;
   border-radius: 8px;
-  height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #94a3b8;
+  order: 1;
+}
+
+#FormUserNotify {
+  font-size: 16px;
+  font-weight: 600;
 }
 
 @media (min-width: 1024px) {
@@ -57,9 +59,12 @@ textarea {
     gap: 50px;
     align-items: start;
   }
-}
 
-#FormUserNotify {
-  font-size: 1rem;
-  font-weight: 750;
+  form {
+    order: 1;
+  }
+
+  #map {
+    order: 2;
+  }
 }
